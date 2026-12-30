@@ -1,0 +1,9 @@
+{
+  "en-US": {
+    "common": {
+      "service-summary": "Free public domain audiobooks read by LibriVox volunteers.",
+      "service-description": "A personal bridge to LibriVox. Browse thousands of free public domain audiobooks by popularity, genre, author or language, and pick up where you stopped.",
+      "service-promo": "Free public domain audiobooks. No account needed."
+    }
+  }
+}

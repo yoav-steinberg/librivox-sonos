@@ -1,0 +1,22 @@
+{
+  "name": "librivox-sonos",
+  "version": "1.0.0",
+  "description": "Unofficial, self-hosted Sonos service for LibriVox's free public domain audiobooks",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "cd test && node test.mjs"
+  },
+  "devDependencies": {
+    "miniflare": "^4.20260730.0",
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "TOKEN": { "description": "Your private password. Make up 16 random letters and digits. It becomes part of your service's address, so don't share it." },
+      "DB": { "description": "Remembers where you stopped in each book." }
+    }
+  }
+}
