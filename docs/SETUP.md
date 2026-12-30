@@ -41,7 +41,6 @@ addresses for the next step. Don't share this page: its address is your password
 | Reporting endpoint version | `2.3`, or the highest 2.x offered |
 | Browse/search results page size | `100` |
 | Integration capabilities | tick only **Enable Extended Metadata** |
-| Search capabilities | SMAPI Catalog, title `Audiobooks`, type GLOBAL, with two categories (ID - Mapped ID): `audiobooks` - `search:books` and `authors` - `search:authors` |
 | Presentation map | only if the form asks for one: copy from your check page |
 | Authentication method | Anonymous |
 | Polling interval | `3600` |
